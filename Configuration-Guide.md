@@ -1,0 +1,1 @@
+This wiki is mainly for learning about how the diversity/benefit system works in detail, so you can easily configure the mod to do whatever you want.
