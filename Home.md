@@ -16,6 +16,8 @@ Some things to always keep in mind:
 
 4. Changing the benefits in the config requires restarting your client to take effect.
 
+5. Make sure you also install [Attribute Fix](https://www.curseforge.com/minecraft/mc-mods/attributefix) to make make attribute modifiers work properly.
+
 If you want to see what config options I recommend other than the default, go to the other page and go to the "What config options should I choose?" section at the end.
 
 Alternatively, if you want to read the boring technical details about how diversity is calculated, and want to customize your experience, please go ahead. But note that it is not necessary at all to enjoy the mod. Even for modpack makers, you pretty much only need to touch `queueSize` and the custom benefits.
