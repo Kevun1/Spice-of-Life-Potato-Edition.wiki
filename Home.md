@@ -14,6 +14,8 @@ Some things to always keep in mind:
 
    - See the other wiki page for more details, but generally, if you increase `queueSize` to be some number, you'll want increase `endDecay` to the same number. Why increase `queueSize`? Well, the larger `queueSize` is, the more food diversity you can get. You generally want `queueSize` to be roughly equal to how many foods are available in the modpack. 
 
+4. Changing the benefits in the config requires restarting your client to take effect.
+
 If you want to see what config options I recommend other than the default, go to the other page and go to the "What config options should I choose?" section at the end.
 
 Alternatively, if you want to read the boring technical details about how diversity is calculated, and want to customize your experience, please go ahead. But note that it is not necessary at all to enjoy the mod. Even for modpack makers, you pretty much only need to touch `queueSize` and the custom benefits.
