@@ -46,3 +46,9 @@ Basically, changing the time penalty function allows you to control for the **ef
 - This makes it so that the maximum diversity is achieved only when you rotate between every single food in your modpack. That means there is no ceiling for the amount of foods you are incentivized to automate, which is the spirit of this mod.
 2. Set `**minContribution** = 1.0`. 
 - This basically eliminates diminishing returns by getting rid of the time penalty. Enable this if you want every single unique food you eat to boost your diversity by the same amount always. This makes creating custom benefit thresholds very easy. However, one side effect is that it can take a long time for diversity to decrease once you stop diversifying and start eating the same foods again.
+
+# Negative Effects
+
+It is possible to add penalties for low food diversity by adding negative attribute modifiers or negative potion effects at low diversity thresholds. 
+
+Note that players start with 0 food diversity, so if you add a negative potion effect at a threshold of 0, players will get that effect instantly upon creating a new world. To stop effects from kicking in immediately, modify the `**minFoodsToActivate**` config option, which will make it so that the player needs to eat `**minFoodsToActivate**` times before *any* benefit activates, regardless of diversity. 
