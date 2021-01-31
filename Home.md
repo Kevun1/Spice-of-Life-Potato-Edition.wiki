@@ -18,4 +18,4 @@ Some things to always keep in mind:
 
 If you want to see what config options I recommend other than the default, go to the other page and go to the "What config options should I choose?" section at the end.
 
-Alternatively, if you want to read the boring technical details about how diversity is calculated, and want to customize your experience, please go ahead. But note that it is not necessary at all to enjoy the mod. Even for modpack makers, you pretty much only need to touch `queueSize`/`endDecay` and the custom benefits.
+Alternatively, if you want to read the boring technical details about how diversity is calculated, and want to customize your experience, please go ahead. But note that it is not necessary at all to enjoy the mod. Even for modpack makers, you pretty much only need to touch `queueSize`//`endDecay` and the custom benefits.
