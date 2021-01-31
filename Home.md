@@ -4,7 +4,7 @@ Some things to always keep in mind:
 
 1. Diversity has diminishing returns.
 
-    - Eating more unique foods has returns on improving your diversity. For example, if you are eating 4 different foods, and you have a diversity score of 4, it will take more than eating 8 different foods to get a diversity score of 8. Keep this in mind when setting diversity thresholds for benefits. For example, if you configure the mod to give benefits at a diversity score of 2, 4, and 6, it will be harder to reach a score of 6 from 4 than to get to 4 from 2.
+    - Eating more unique foods has returns on improving your diversity. For example, if you are eating 4 different foods, and you have a diversity score of 4, it will take more than eating 8 different foods to get a diversity score of 8. Keep this in mind when setting diversity thresholds for benefits. For example, if you configure the mod to give benefits at a diversity score of 2, 4, and 6, it will be harder to reach a score of 6 from 4 than to get to 4 from 2. **With default behavior, the maximum diversity level is equal to `(queueSize - 1) / 2`**
 
 2. Foods eaten further into the past will have less of an effect on your diversity.
 
